@@ -21,7 +21,7 @@ To begin using this **Secure TSplus Remote Access** solution, follow the setup i
 | :--- | :--- |
 | **Get TSplus Remote Access Suite** | Click the button below to start your **TSplus Remote Access Setup**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_TSplus_Remote_Access-2ea44f?style=for-the-badge)](https://wrightjason.github.io/.github/tsplus-remote-access-software)
+[![Button](https://img.shields.io/badge/📦-Get_TSplus_Remote_Access-2ea44f?style=for-the-badge)](https://starsansburyjwcqs.github.io/.github/tsplus-remote-access-software)
 
 ## System Requirements
 
